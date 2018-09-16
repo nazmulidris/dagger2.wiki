@@ -19,7 +19,7 @@ Example2 is much more sophisticated than Example1. The idea is to create a servi
 takes a long URL and uses a URL shortening service to turn this into a short URL. The basic code
 is available here (in Kotlin).
 
-Here's a link to the [repo](https://github.com/nazmulidris/dagger2/tree/master/java).
+Here's a link to the [repo](https://github.com/nazmulidris/dagger2/tree/master/java/src/main/java/example2).
 
 ```kotlin
 #!/usr/bin/env kscript
