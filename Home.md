@@ -8,6 +8,6 @@ This project is split into 2 parts: Java code and Android code.
 Here are some docs on each.
 
 1. [[Getting started w/ Dagger 2]]
-1. [Basic Java example]
-1. [Semi complex Java example]
-1. [Android example]
+1. [[Basic Java example]]
+1. [[Semi complex Java example]]
+1. [[Android example]]
