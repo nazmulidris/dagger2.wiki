@@ -21,7 +21,7 @@ interface UrlShortenServiceComponent {
 
     UrlShortenService urlShortenService();
 
-    void injectObjectsIntoFieldsOf(MainActivity activity); // Needed for Android
+    void injectObjectsIntoFieldsOf(MainActivity activity); // <- Needed for Android
 }
 ```
 
@@ -31,7 +31,9 @@ Here's the code that goes into the Activity that relies on objects created by th
 public class MainActivity extends AppCompatActivity {
 
     @Inject
-    UrlShortenService service; // This is where Dagger 2 will make the injection
+    UrlShortenService service; // <- This is where Dagger 2 will make 
+                               //    the injection of an object it
+                               //    created into the field
 
     private TextView textOutput;
 
@@ -44,11 +46,10 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void loadComponent() {
-        // This is called while in onCreate() and makes
-        // the @Inject into the field above possible
-        DaggerUrlShortenServiceComponent
-                .create()
-                .injectObjectsIntoFieldsOf(this); 
+        
+        DaggerUrlShortenServiceComponent           // <- This is called while in onCreate()
+                .create()                          //    and it allows the @Inject into the
+                .injectObjectsIntoFieldsOf(this);  //    field above possible.
     }
     
     ...
