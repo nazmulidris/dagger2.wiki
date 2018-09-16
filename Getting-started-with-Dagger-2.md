@@ -26,6 +26,8 @@ To learn more about Dagger 2, here are some excellent resources.
 1. [Excellent video on Dependency Injection](https://www.youtube.com/watch?v=IKD2-MAkXyQ)
 1. [Excellent video on Dagger 2 by Jake Wharton](https://www.youtube.com/watch?v=plK0zyRLIP8)
 1. [Excellent tutorial on Dagger 2 and Android tutorial](https://github.com/codepath/android_guides/wiki/Dependency-Injection-with-Dagger-2)
+1. [SO - @Named](https://stackoverflow.com/questions/45080227/dagger2-where-inject-named-provides-in-dependent-module)
+1. [SO - @Inject constructor params](https://stackoverflow.com/questions/32076244/dagger-2-injecting-parameters-of-constructor)
 
 # Annotations
 
