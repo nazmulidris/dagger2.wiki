@@ -6,7 +6,7 @@ This project is split into 2 parts: Java code and Android code.
     1. [Simple Example 1 code](https://github.com/nazmulidris/dagger2/tree/master/java/src/main/java/example1)
     1. [Complex Example 2 code](https://github.com/nazmulidris/dagger2/tree/master/java/src/main/java/example2)
 
-1. **Android** - There is 1 example in the [`android/`(https://github.com/nazmulidris/dagger2/tree/master/android) folder. Import the project into Android Studio (as a gradle project).
+1. **Android** - There is 1 example in the [`android/`](https://github.com/nazmulidris/dagger2/tree/master/android) folder. Import the project into Android Studio (as a gradle project).
 
 Here are some docs on each.
 
