@@ -15,5 +15,5 @@ Here are some docs on each.
 
 1. [[Getting started with Dagger 2]]
 1. [[Basic Java example]]
-1. [[Semi complex Java example]]
+1. [[Complex Java example]]
 1. [[Android example]]
