@@ -18,6 +18,8 @@ This is an extremely basic example to get started with Dagger 2. The `Main` clas
 message to the console. However, it does not create a `Log` object itself, and relies on Dagger 2
 to provide an object that implements this interface.
 
+Here's a link to the [repo](https://github.com/nazmulidris/dagger2/tree/master/java).
+
 The `Log` interface is just 1 method.
 
 ```java
