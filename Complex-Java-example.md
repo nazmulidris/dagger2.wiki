@@ -157,6 +157,6 @@ interface UrlShortenServiceComponent {
 
 # References
 - [Excellent tutorial on Dagger 2 and Android tutorial](https://github.com/codepath/android_guides/wiki/Dependency-Injection-with-Dagger-2)
-- [OkHttp maven](https://mvnrepository.com/artifact/com.squareup.okhttp3/okhttp/3.9.0)
 - [SO - @Named](https://stackoverflow.com/questions/45080227/dagger2-where-inject-named-provides-in-dependent-module)
 - [SO - @Inject constructor params](https://stackoverflow.com/questions/32076244/dagger-2-injecting-parameters-of-constructor)
+- [OkHttp maven](https://mvnrepository.com/artifact/com.squareup.okhttp3/okhttp/3.9.0)
