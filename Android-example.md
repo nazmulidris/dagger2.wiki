@@ -44,10 +44,11 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void loadComponent() {
+        // This is called while in onCreate() and makes
+        // the @Inject into the field above possible
         DaggerUrlShortenServiceComponent
                 .create()
-                .injectObjectsIntoFieldsOf(this); // This is called while in onCreate() and makes
-                                                  // the @Inject into the field above possible
+                .injectObjectsIntoFieldsOf(this); 
     }
     
     ...
