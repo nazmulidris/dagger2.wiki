@@ -4,10 +4,13 @@ The Android example is just a port of the [[Complex Java Example]] to Android, w
 
 Here's a link to the [repo](https://github.com/nazmulidris/dagger2/tree/master/android).
 
+## Field injection
 The biggest change required for Android is that field injection is needed since Android components (Activity, Fragment, Service, etc) are created by the Android system itself, and this is the only way for Dagger to hook into the creation lifecycle, since constructors for Android components aren't available.
 
+## Dagger 2 Component needs a method that accepts an Activity instance
 Thus in `onCreate()` a method has to be called on the Dagger 2 component (that's almost identical to the one from the Complex Java example), so that Dagger 2 can populate all the fields marked with `@Inject`. In order to do this, an instance of the Android component (strongly typed) has to be passed to the Dagger 2 component. This is done by simply having a single line in the Dagger 2 Component class, which Dagger 2 will create the appropriate source code for. 
 
+## Dagger 2 Component changes
 Here's the code that goes in the Dagger 2 Component.
 ```java
 @Singleton
@@ -22,6 +25,7 @@ interface UrlShortenServiceComponent {
 }
 ```
 
+## Activity code
 Here's the code that goes into the Activity that relies on objects created by the Dagger 2 Component.
 ```java
 public class MainActivity extends AppCompatActivity {
