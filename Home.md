@@ -1,5 +1,3 @@
-[TOC] 
-
 # Dagger 2 (Java and Android)
 
 This project is split into 2 parts: Java code and Android code.
