@@ -14,6 +14,7 @@ There is 1 example in the [`android/`](https://github.com/nazmulidris/dagger2/tr
 Here are some docs on each.
 
 1. [[Getting started with Dagger 2]]
+1. [[Simplest Java example]]
 1. [[Simple Java example]]
 1. [[Complex Java example]]
 1. [[Android example]]
