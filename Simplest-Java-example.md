@@ -59,8 +59,8 @@ There's only one `Main` class, there's no interface that has to be implemented b
 is pretty straightforward to tell Dagger 2 to create this object and expose it as a dependency.
 
 ```java
-    @Inject
-    Main() {}
+@Inject
+Main() {}
 ```
 
 The way in which to do this is to annotate the no arg constructor of `Main` with `@Inject`. This
@@ -83,9 +83,9 @@ Please note that it's called in the `main()` method of the `Main` class. So we d
 an instance of `Main`. It's done for us by Dagger 2.
 
 ```java
-    public static void main(String[] args) {
-        DaggerLogComponent.builder().build().providesMain().run();
-    }
+public static void main(String[] args) {
+    DaggerLogComponent.builder().build().providesMain().run();
+}
 ```
 
 How did this work? Dagger 2 knows how it can create a `Main` class, since the no-arg constructor
@@ -134,9 +134,9 @@ Note that the `providesLog()` method is declared, but an object is **NOT** creat
 simply do the following in this method and it would work.
 
 ```java
-    Log providesLogger() {
-        return new ConsoleLogger();
-    }
+Log providesLogger() {
+    return new ConsoleLogger();
+}
 ```
 
 However, by adding a parameter to this `providesLog()` method, we are telling Dagger 2 to figure
