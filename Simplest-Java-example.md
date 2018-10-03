@@ -146,6 +146,7 @@ out how to get an **instance** of `ConsoleLogger` on its own, but then return it
 In order to make this happen, we have to make the `ConsoleLogger` class more complex though.
 
 ```java
+@Singleton
 class ConsoleLogger implements Log {
 
     @Inject
@@ -160,6 +161,10 @@ class ConsoleLogger implements Log {
 
 By simply adding a no-arg constructor and marking it w/ `@Inject` we are able to tell Dagger 2
 how to provide an instance of `ConsoleLogger` that it can provide! How awesome is that!
+
+Also note that the `@Singleton` annotation is applied to the class and not the method, since we
+are using a `@Inject`. If we were using a provider and module then the `@Singleton` annotation
+would not be at the class level; this is only for `@Inject`.
 
 Finally we have to change the `Main` class so that it knows how to work w/ the `LogModule` that
 we just added.
