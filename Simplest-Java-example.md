@@ -115,13 +115,11 @@ So we add some more complexity to our component.
 @Component(modules = {LogModule.class})
 @Singleton
 interface LogComponent {
-
     Main providesMain();
 }
 
 @Module
 class LogModule {
-
     @Provides
     @Singleton
     Log providesLogger(ConsoleLogger logger) {
