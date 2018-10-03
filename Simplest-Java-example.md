@@ -128,7 +128,7 @@ class LogModule {
 }
 ```
 
-Note that the `providesLog()` method is declared, but an object is **NOT** created here! We could
+Note that the `providesLogger()` method is declared, but an object is **NOT** created here! We could
 simply do the following in this method and it would work.
 
 ```java
